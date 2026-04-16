@@ -2,4 +2,4 @@
 
 **ACL 2026 Findings**
 
-Code and cached LLM outputs will be released by the conference date (July 2026).
+Code will be released by the conference date (July 2026).
